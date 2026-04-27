@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/libusb/libusb-compat-0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libusb-compat-0.1",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libusb-compat-0.1"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.1.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fa48019fc108f70ab85b6838cbd25da295d30bf0f141fdc333ee826838c35015"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c418d6ce65085606d54576eedeefd5d374e15b1420d677eb722f3fe01d89aea7"
+        }
+      ],
+      "purl": "pkg:rpm/libusb-compat-0.1@0.1.8-1",
+      "type": "library",
+      "version": "0.1.8-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b692dcf674c070c8c0bee3c8230ce4ee5903f926d77dc8b968a4dd1b70f9b05c"
+        }
+      ],
+      "name": "libusb-compat-0.1.8.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/libusb/libusb-compat-0.1/releases/download/v0.1.8/libusb-compat-0.1.8.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libusb-compat-0.1.8.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d739b643e57ff6c476a93d6b9596d136106864cc74a659be6e564bffcbab1a5"
+        }
+      ],
+      "name": "libusb-config-multilib.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libusb-compat-0.1/raw/rawhide/f/libusb-config-multilib.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libusb-config-multilib.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/libusb/libusb-compat-0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libusb-compat-0.1",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libusb-compat-0.1"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.1.8-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "fa48019fc108f70ab85b6838cbd25da295d30bf0f141fdc333ee826838c35015"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c418d6ce65085606d54576eedeefd5d374e15b1420d677eb722f3fe01d89aea7"
+        }
+      ],
+      "purl": "pkg:rpm/libusb-compat-0.1@0.1.8-1",
+      "type": "library",
+      "version": "0.1.8-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

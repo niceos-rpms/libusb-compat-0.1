@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "libusb-compat-0.1.8.tar.bz2",
+      "gost12": "81f8f98e85f6565cacffcfb2d4c285081f0541620953b18d76c8d9e53bca538f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libusb-compat-0.1.8.tar.bz2",
+      "remote_url": "https://github.com/libusb/libusb-compat-0.1/releases/download/v0.1.8/libusb-compat-0.1.8.tar.bz2",
+      "sha256": "b692dcf674c070c8c0bee3c8230ce4ee5903f926d77dc8b968a4dd1b70f9b05c",
+      "size": 303085,
+      "token": "https://github.com/libusb/libusb-compat-0.1/releases/download/v0.1.8/libusb-compat-0.1.8.tar.bz2",
+      "wanted": "libusb-compat-0.1.8.tar.bz2"
+    },
+    {
+      "dst_name": "libusb-config-multilib.patch",
+      "gost12": "175c1fe1f9a711ad5eff49f655b78108a23cf31bef38378d85d81937aaa265e1",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "libusb-config-multilib.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libusb-compat-0.1/raw/rawhide/f/libusb-config-multilib.patch",
+      "sha256": "3d739b643e57ff6c476a93d6b9596d136106864cc74a659be6e564bffcbab1a5",
+      "size": 801,
+      "token": "https://src.fedoraproject.org/rpms/libusb-compat-0.1/raw/rawhide/f/libusb-config-multilib.patch",
+      "wanted": "libusb-config-multilib.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libusb-compat-0.1",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.1.8-1",
+    "name": "libusb-compat-0.1",
+    "release": "1",
+    "version": "0.1.8"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libusb-compat-0.1.spec",
+    "gost12": "7d577e54574ed64249ad3c16927a01029600812fe5d829ffd15fe1c8d2fc39dd",
+    "preprocessed_sha256": "9cb64fbe8a3c6b46178c100009fdcf4d1a38a7385de925acb3f3b5e7c3f3f99d",
+    "sha256": "fa48019fc108f70ab85b6838cbd25da295d30bf0f141fdc333ee826838c35015"
+  }
+}
